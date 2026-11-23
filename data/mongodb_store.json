@@ -1,0 +1,172 @@
+{
+  "collections": {
+    "vector_documents": [
+      {
+        "company_id": "comp_notebook_d6856f",
+        "company_name": "comp_notebook_d6856f",
+        "source": "youtube script.txt",
+        "chunk": 0,
+        "text": "Title: \"Understanding Natural Disasters: Causes and Effects\"\n\nIntro:\n\nHello and welcome to our channel! Today, we're going to talk about natural disasters, their causes, and the impact they can have on communities and the environment. Natural disasters are events that occur naturally and can have devastating consequences. They can range from earthquakes and hurricanes to floods and wildfires, and they can occur anywhere in the world. In this video, we'll go over the different types of natural disasters, their causes, and the ways we can prepare for and respond to them.\n\nBody:\n\n1.Earthquakes: Earthquakes are caused by the movement of tectonic plates in the Earth's crust. They can be triggered by volcanic activity, underground mining, or even the construction of large buildings. Earthquakes",
+        "created_at": "2026-11-23T11:26:05.416Z"
+      },
+      {
+        "company_id": "comp_notebook_d6856f",
+        "company_name": "comp_notebook_d6856f",
+        "source": "youtube script.txt",
+        "chunk": 1,
+        "text": "plates in the Earth's crust. They can be triggered by volcanic activity, underground mining, or even the construction of large buildings. Earthquakes can cause significant damage to buildings and infrastructure, and they can also trigger other natural disasters such as landslides and tsunamis.\n\n2.Tsunamis: Tsunamis are giant waves that are caused by earthquakes, volcanic eruptions, or landslides. They can travel across oceans and cause widespread damage along coastlines. Tsunamis can be difficult to predict, but early warning systems can help people evacuate to safety before they hit.\n\n3.Hurricane/Typhoon: These are large storms that form over the ocean and can bring strong winds, heavy rain, and flooding to coastal areas when they make landfall. Hurricane/typhoons can be difficult to pred",
+        "created_at": "2026-11-23T11:26:05.416Z"
+      },
+      {
+        "company_id": "comp_notebook_d6856f",
+        "company_name": "comp_notebook_d6856f",
+        "source": "youtube script.txt",
+        "chunk": 2,
+        "text": "r the ocean and can bring strong winds, heavy rain, and flooding to coastal areas when they make landfall. Hurricane/typhoons can be difficult to predict and can cause significant damage to buildings, infrastructure, and crops.\n\n4.Floods: Floods occur when there is too much water in an area, often due to heavy rain or the failure of a dam or levee. Floods can cause damage to buildings, infrastructure, and crops, and can also lead to landslides and other hazards.\n\n5.Wildfires: Wildfires are large fires that can be caused by lightning, human activity, or other factors. They can spread quickly through dry or overgrown areas and can cause significant damage to buildings, infrastructure, and the environment.\n\n6.Tornadoes: Tornadoes are violent, rotating storms that form on land and can cause si",
+        "created_at": "2026-11-23T11:26:05.416Z"
+      },
+      {
+        "company_id": "comp_notebook_d6856f",
+        "company_name": "comp_notebook_d6856f",
+        "source": "youtube script.txt",
+        "chunk": 3,
+        "text": "cant damage to buildings, infrastructure, and the environment.\n\n6.Tornadoes: Tornadoes are violent, rotating storms that form on land and can cause significant damage with their high winds and flying debris. Tornadoes can be difficult to predict and can strike with little warning, making it important for people to be prepared and have a plan in place in case one occurs.\n\n7.Droughts: Droughts are prolonged periods of dry weather that can lead to water shortages and crop failures. Droughts can have significant impacts on communities, especially in areas that rely on agriculture or have limited water resources.\n\n8.Avalanches: Avalanches are large masses of snow and ice that can be triggered by natural factors such as temperature changes or human activity. They can cause significant damage in",
+        "created_at": "2026-11-23T11:26:05.416Z"
+      },
+      {
+        "company_id": "comp_notebook_d6856f",
+        "company_name": "comp_notebook_d6856f",
+        "source": "youtube script.txt",
+        "chunk": 4,
+        "text": "e masses of snow and ice that can be triggered by natural factors such as temperature changes or human activity. They can cause significant damage in mountain areas and can be difficult to predict.\n\nConclusion:\n\nNatural disasters can have significant impacts on communities and the environment, but there are steps we can take to prepare for and respond to them. It's important to be aware of the types of natural disasters that can occur in your area, have an emergency plan in place, and stay informed about any potential hazards. Thank you for watching, and stay safe!",
+        "created_at": "2026-11-23T11:26:05.416Z"
+      }
+    ],
+    "companies": [
+      {
+        "company_id": "comp_notebook_d6856f",
+        "company_name": "comp_notebook_d6856f",
+        "usage_collection": "comp_notebook_d6856f_usage",
+        "token_limit": 100000,
+        "tokens_used": {
+          "ingest_tokens": 943,
+          "prompt_tokens": 3402,
+          "completion_tokens": 530,
+          "total_tokens": 4875
+        },
+        "api_status": "ACTIVE",
+        "updated_at": "2026-11-23T11:36:33.462Z"
+      }
+    ],
+    "comp_notebook_d6856f_usage": [
+      {
+        "company_id": "comp_notebook_d6856f",
+        "company_name": "comp_notebook_d6856f",
+        "usage_collection": "comp_notebook_d6856f_usage",
+        "endpoint": "/ingest",
+        "request_type": "FILE_INGEST",
+        "input_summary": "youtube script.txt (5 chunks)",
+        "ingest_tokens": 943,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "request_total_tokens": 943,
+        "cumulative_tokens_used": 943,
+        "token_limit": 100000,
+        "remaining_tokens": 99057,
+        "usage_status": "ACTIVE",
+        "timestamp": "2026-11-23T11:26:05.442Z"
+      },
+      {
+        "company_id": "comp_notebook_d6856f",
+        "company_name": "comp_notebook_d6856f",
+        "usage_collection": "comp_notebook_d6856f_usage",
+        "endpoint": "/chat",
+        "request_type": "RAG_CHAT",
+        "input_summary": "what is earthquake",
+        "ingest_tokens": 0,
+        "prompt_tokens": 850,
+        "completion_tokens": 144,
+        "request_total_tokens": 994,
+        "cumulative_tokens_used": 1937,
+        "token_limit": 100000,
+        "remaining_tokens": 98063,
+        "usage_status": "ACTIVE",
+        "timestamp": "2026-11-23T11:26:16.363Z"
+      },
+      {
+        "company_id": "comp_notebook_d6856f",
+        "company_name": "comp_notebook_d6856f",
+        "usage_collection": "comp_notebook_d6856f_usage",
+        "endpoint": "/chat",
+        "request_type": "RAG_CHAT",
+        "input_summary": "what is earthquake",
+        "ingest_tokens": 0,
+        "prompt_tokens": 850,
+        "completion_tokens": 144,
+        "request_total_tokens": 994,
+        "cumulative_tokens_used": 2931,
+        "token_limit": 100000,
+        "remaining_tokens": 97069,
+        "usage_status": "ACTIVE",
+        "timestamp": "2026-11-23T11:26:46.151Z"
+      },
+      {
+        "company_id": "comp_notebook_d6856f",
+        "company_name": "comp_notebook_d6856f",
+        "usage_collection": "comp_notebook_d6856f_usage",
+        "endpoint": "/chat",
+        "request_type": "RAG_CHAT",
+        "input_summary": "what is Hurricane ?",
+        "ingest_tokens": 0,
+        "prompt_tokens": 851,
+        "completion_tokens": 146,
+        "request_total_tokens": 997,
+        "cumulative_tokens_used": 3928,
+        "token_limit": 100000,
+        "remaining_tokens": 96072,
+        "usage_status": "ACTIVE",
+        "timestamp": "2026-11-23T11:28:06.909Z"
+      },
+      {
+        "company_id": "comp_notebook_d6856f",
+        "company_name": "comp_notebook_d6856f",
+        "usage_collection": "comp_notebook_d6856f_usage",
+        "api_key_name": "comp_notebook_d6856f Default Personal Key",
+        "api_key_preview": "vp_live_co...bd1a37",
+        "endpoint": "/chat",
+        "request_type": "RAG_CHAT",
+        "input_summary": "summize the document",
+        "ingest_tokens": 0,
+        "prompt_tokens": 851,
+        "completion_tokens": 96,
+        "request_total_tokens": 947,
+        "cumulative_tokens_used": 4875,
+        "token_limit": 100000,
+        "remaining_tokens": 95125,
+        "usage_status": "ACTIVE",
+        "timestamp": "2026-11-23T11:36:33.462Z"
+      }
+    ],
+    "api_keys": [
+      {
+        "key_id": "key_826e777895",
+        "key_name": "comp_notebook_d6856f Default Personal Key",
+        "api_key": "vp_live_compnote_49e5773bddfbaa85f400731eb4bd1a37",
+        "api_key_preview": "vp_live_co...bd1a37",
+        "company_id": "comp_notebook_d6856f",
+        "company_name": "comp_notebook_d6856f",
+        "owner_email": "",
+        "status": "ACTIVE",
+        "requests_count": 1,
+        "tokens_used": {
+          "ingest_tokens": 0,
+          "prompt_tokens": 851,
+          "completion_tokens": 96,
+          "total_tokens": 947
+        },
+        "created_at": "2026-11-23T11:31:30.524Z",
+        "last_used_at": "2026-11-23T11:36:33.462Z"
+      }
+    ]
+  }
+}
