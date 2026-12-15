@@ -1,5 +1,6 @@
 import fsSync from "node:fs";
 import fs from "node:fs/promises";
+import os from "node:os";
 import path from "node:path";
 import { NativeMongoWireClient } from "./mongoWire.ts";
 
@@ -15,7 +16,7 @@ export interface DocRecord {
   [key: string]: any;
 }
 
-const LOCAL_STORE_PATH = path.resolve(process.cwd(), "data", "mongodb_store.json");
+const LOCAL_STORE_PATH = path.join(os.tmpdir(), "mongodb_store.json");
 
 interface LocalDatabaseDump {
   collections: Record<string, DocRecord[]>;
