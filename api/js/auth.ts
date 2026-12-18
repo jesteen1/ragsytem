@@ -25,30 +25,6 @@ function readEnvSetting(key: string, defaultVal = ""): string {
   if (process.env[key]) {
     return process.env[key]!.trim().replace(/^["']|["']$/g, "");
   }
-  const candidatePaths = [
-    path.resolve(process.cwd(), ".env"),
-    path.resolve(process.cwd(), "aiservice", ".env"),
-  ];
-  for (const p of candidatePaths) {
-    try {
-      if (!fsSync.existsSync(p)) continue;
-      const lines = fsSync.readFileSync(p, "utf-8").split(/\r?\n/);
-      for (const line of lines) {
-        const trimmed = line.trim();
-        if (!trimmed || trimmed.startsWith("#")) continue;
-        const eqIdx = trimmed.indexOf("=");
-        if (eqIdx === -1) continue;
-        const k = trimmed.slice(0, eqIdx).trim();
-        if (k === key) {
-          const val = trimmed.slice(eqIdx + 1).trim().replace(/^["']|["']$/g, "");
-          process.env[key] = val;
-          return val;
-        }
-      }
-    } catch {
-      // ignore
-    }
-  }
   return defaultVal;
 }
 

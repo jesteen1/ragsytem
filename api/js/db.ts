@@ -1,5 +1,6 @@
 import fsSync from "node:fs";
 import fs from "node:fs/promises";
+import os from "node:os";
 import path from "node:path";
 import { NativeMongoWireClient } from "./mongoWire.ts";
 
@@ -15,7 +16,7 @@ export interface DocRecord {
   [key: string]: any;
 }
 
-const LOCAL_STORE_PATH = path.resolve(process.cwd(), "data", "mongodb_store.json");
+const LOCAL_STORE_PATH = path.join(os.tmpdir(), "mongodb_store.json");
 
 interface LocalDatabaseDump {
   collections: Record<string, DocRecord[]>;
@@ -28,30 +29,6 @@ let lastConnectAttemptMs = 0;
 export function readEnvKeyFallback(key: string): string | undefined {
   if (process.env[key]) {
     return process.env[key]?.trim().replace(/^["']|["']$/g, "");
-  }
-  const candidatePaths = [
-    path.resolve(process.cwd(), ".env"),
-    path.resolve(process.cwd(), "aiservice", ".env"),
-  ];
-  for (const p of candidatePaths) {
-    try {
-      if (!fsSync.existsSync(p)) continue;
-      const lines = fsSync.readFileSync(p, "utf-8").split(/\r?\n/);
-      for (const line of lines) {
-        const trimmed = line.trim();
-        if (!trimmed || trimmed.startsWith("#")) continue;
-        const eqIdx = trimmed.indexOf("=");
-        if (eqIdx === -1) continue;
-        const k = trimmed.slice(0, eqIdx).trim();
-        if (k === key) {
-          const val = trimmed.slice(eqIdx + 1).trim().replace(/^["']|["']$/g, "");
-          process.env[key] = val;
-          return val;
-        }
-      }
-    } catch {
-      // ignore
-    }
   }
   return undefined;
 }
